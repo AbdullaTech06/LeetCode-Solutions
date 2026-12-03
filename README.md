@@ -557,6 +557,7 @@ pushing leetcode submissions over here
 | [3689-maximum-total-subarray-value-i](https://github.com/AbdullaTech06/leetcode/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/AbdullaTech06/leetcode/tree/main/3691-maximum-total-subarray-value-ii/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/AbdullaTech06/leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3698-split-array-with-minimum-difference](https://github.com/AbdullaTech06/leetcode/tree/main/3698-split-array-with-minimum-difference/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AbdullaTech06/leetcode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/AbdullaTech06/leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AbdullaTech06/leetcode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -966,6 +967,7 @@ pushing leetcode submissions over here
 | [2574-left-and-right-sum-differences](https://github.com/AbdullaTech06/leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/AbdullaTech06/leetcode/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/AbdullaTech06/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3698-split-array-with-minimum-difference](https://github.com/AbdullaTech06/leetcode/tree/main/3698-split-array-with-minimum-difference/) | Medium |
 | [3699-number-of-zigzag-arrays-i](https://github.com/AbdullaTech06/leetcode/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/AbdullaTech06/leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/AbdullaTech06/leetcode/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
